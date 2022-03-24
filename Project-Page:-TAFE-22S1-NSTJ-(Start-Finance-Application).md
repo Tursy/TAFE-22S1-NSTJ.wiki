@@ -9,5 +9,5 @@ The project is based on the the pre-existing open source Star Finance project. T
 
 ## Responsibilities:
 
-* Stephanie: Develop Branch_appointments_5 Merge Code to Master Create wiki pages
-* Nicholas: Develop feat_ContactDetails Merge Code to Master Create readme page
+* Stephanie: Develop feat_Appointments, merge code to Master, create wiki pages
+* Nicholas: Develop feat_ContactDetails, merge code to Master, create readme page
