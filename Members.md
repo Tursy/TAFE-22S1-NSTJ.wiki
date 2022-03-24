@@ -7,7 +7,7 @@
 |-
 | style="font-weight:bold;" | Responsibilities
 | Develop feat_ContactDetails
-| Develop Branch_appointments_5
+| Develop Branch_appointments
 | 
 |-
 | 
@@ -16,8 +16,7 @@
 | 
 |-
 | 
-| Create website
+| Create website | Create readme page
 | Create wiki pages
-| Create readme page
 | 
 |}
