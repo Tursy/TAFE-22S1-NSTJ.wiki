@@ -3,20 +3,16 @@
 ! style="font-weight:bold;" | Collaborators
 ! Nicholas Turci (Student 1)
 ! Stephanie Lewis (Student 2)
-! 
 |-
 | style="font-weight:bold;" | Responsibilities
 | Develop feat_ContactDetails
-| Develop Branch_appointments
-| 
+| Develop feat_Appointments
 |-
 | 
-| Merge Code to Master
-| Merge Code to Master
-| 
+| Merge code to Master
+| Merge code to Master
 |-
 | 
-| Create website | Create readme page
+| 
 | Create wiki pages
-| 
 |}
