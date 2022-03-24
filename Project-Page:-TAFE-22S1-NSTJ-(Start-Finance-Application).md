@@ -4,10 +4,10 @@ The project is based on the the pre-existing open source Star Finance project. T
 
 ## Collaborators:
 
-*     Nicholas Turci (Student 1)
-*     Stephanie Lewis (Student 2)
+* Nicholas Turci (Student 1)
+* Stephanie Lewis (Student 2)
 
 ## Responsibilities:
 
-*     Stephanie: Develop Branch_appointments_5 Merge Code to Master Create wiki pages
-*     Nicholas: Develop feat_ContactDetails Merge Code to Master Create readme page
+* Stephanie: Develop Branch_appointments_5 Merge Code to Master Create wiki pages
+* Nicholas: Develop feat_ContactDetails Merge Code to Master Create readme page
